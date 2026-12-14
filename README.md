@@ -13,12 +13,12 @@ I study how firms and governments create and capture value from emerging technol
 
 ### Research themes
 
-| | Theme | |
-|:-:|---|---|
-| <img src="assets/star-knowledge.svg" width="14" alt=""> | **Knowledge** | organizing knowledge for innovation |
-| <img src="assets/star-value.svg" width="14" alt=""> | **Value** | competitive advantage and value capture |
-| <img src="assets/star-institutions.svg" width="14" alt=""> | **Institutions** | states and nations steering the direction of innovation |
-| <img src="assets/star-commitment.svg" width="14" alt=""> | **Commitment** | entrepreneurial judgment under uncertainty |
+<table>
+  <tr><td><img src="assets/star-knowledge.svg" width="14" alt=""></td><td><b>Knowledge</b></td><td>organizing knowledge for innovation</td></tr>
+  <tr><td><img src="assets/star-value.svg" width="14" alt=""></td><td><b>Value</b></td><td>competitive advantage and value capture</td></tr>
+  <tr><td><img src="assets/star-institutions.svg" width="14" alt=""></td><td><b>Institutions</b></td><td>states and nations steering the direction of innovation</td></tr>
+  <tr><td><img src="assets/star-commitment.svg" width="14" alt=""></td><td><b>Commitment</b></td><td>entrepreneurial judgment under uncertainty</td></tr>
+</table>
 
 ### Code
 
