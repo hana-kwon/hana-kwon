@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="Hana Kwon. Research Associate, Harvard Business School. Strategy, innovation and emerging technologies.">
+<style>
+.name{font:600 34px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.2em}
+.role{font:400 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.12em}
+.tag{font:italic 400 24px Georgia,"Times New Roman",serif}
+.chip{font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.16em}
+.big{transform-box:fill-box;transform-origin:center;animation:gl 1.8s ease-in-out infinite}
+.mini{transform-box:fill-box;transform-origin:center;animation:tw 1.6s ease-in-out infinite}
+.mini2{transform-box:fill-box;transform-origin:center;animation:tw 1.6s ease-in-out .5s infinite}
+@keyframes gl{0%,100%{transform:scale(1.15)}50%{transform:scale(.9)}}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.8) rotate(-6deg)}40%{opacity:1;transform:scale(1.1) rotate(8deg)}70%{opacity:.6;transform:scale(.9) rotate(12deg)}}
+@media (prefers-reduced-motion:reduce){.big,.mini,.mini2{animation:none}}
+</style>
+<defs>
+<clipPath id="r"><rect width="1280" height="300" rx="14"/></clipPath>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<radialGradient id="halo"><stop offset="0" stop-color="#E46F80" stop-opacity=".28"/><stop offset="1" stop-color="#E46F80" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#r)">
+<rect width="1280" height="300" fill="#12181D"/>
+<g filter="url(#b)" opacity=".22">
+<ellipse cx="760" cy="40" rx="220" ry="120" fill="#FFC46B"/>
+<ellipse cx="980" cy="230" rx="200" ry="110" fill="#F47C7C"/>
+<ellipse cx="1180" cy="90" rx="190" ry="120" fill="#7EC4F0"/>
+<ellipse cx="560" cy="290" rx="230" ry="90" fill="#7FC8A4"/>
+<ellipse cx="1080" cy="300" rx="160" ry="80" fill="#B89BF2"/>
+</g>
+<g stroke="#28333A" stroke-width="1" opacity=".55"><path d="M40 0V300"/><path d="M80 0V300"/><path d="M120 0V300"/><path d="M160 0V300"/><path d="M200 0V300"/><path d="M240 0V300"/><path d="M280 0V300"/><path d="M320 0V300"/><path d="M360 0V300"/><path d="M400 0V300"/><path d="M440 0V300"/><path d="M480 0V300"/><path d="M520 0V300"/><path d="M560 0V300"/><path d="M600 0V300"/><path d="M640 0V300"/><path d="M680 0V300"/><path d="M720 0V300"/><path d="M760 0V300"/><path d="M800 0V300"/><path d="M840 0V300"/><path d="M880 0V300"/><path d="M920 0V300"/><path d="M960 0V300"/><path d="M1000 0V300"/><path d="M1040 0V300"/><path d="M1080 0V300"/><path d="M1120 0V300"/><path d="M1160 0V300"/><path d="M1200 0V300"/><path d="M1240 0V300"/><path d="M0 20H1280"/><path d="M0 60H1280"/><path d="M0 100H1280"/><path d="M0 140H1280"/><path d="M0 180H1280"/><path d="M0 220H1280"/><path d="M0 260H1280"/></g>
+<g stroke="#76868F" stroke-width="1.2" opacity=".55"><path d="M194 60h12M200 54v12"/><path d="M194 268h12M200 262v12"/><path d="M354 60h12M360 54v12"/><path d="M354 268h12M360 262v12"/><path d="M514 60h12M520 54v12"/><path d="M514 268h12M520 262v12"/><path d="M674 60h12M680 54v12"/><path d="M674 268h12M680 262v12"/><path d="M834 60h12M840 54v12"/><path d="M834 268h12M840 262v12"/><path d="M994 60h12M1000 54v12"/><path d="M994 268h12M1000 262v12"/><path d="M1154 60h12M1160 54v12"/><path d="M1154 268h12M1160 262v12"/></g>
+<circle cx="103" cy="92" r="26" fill="url(#halo)"/>
+<g transform="translate(91 80) scale(1.2)"><path class="big" d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" fill="#E46F80"/></g>
+<g transform="translate(117 64) scale(.42)"><path class="mini" d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" fill="#E46F80"/></g>
+<g transform="translate(115 79) scale(.24)"><path class="mini2" d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" fill="#E46F80"/></g>
+<text x="140" y="104" class="name" fill="#E9EEF0">HANA KWON</text>
+<text x="92" y="146" class="role" fill="#A7B4BC">RESEARCH ASSOCIATE · HARVARD BUSINESS SCHOOL</text>
+<text x="92" y="192" class="tag" fill="#E9EEF0">Strategy and innovation in emerging technologies</text>
+<g transform="translate(92 228)"><path d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" transform="scale(.6)" fill="#8FCBF2"/><text x="20" y="10.5" class="chip" fill="#8FCBF2">KNOWLEDGE</text></g><g transform="translate(224 228)"><path d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" transform="scale(.6)" fill="#F2C27B"/><text x="20" y="10.5" class="chip" fill="#F2C27B">VALUE</text></g><g transform="translate(320 228)"><path d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" transform="scale(.6)" fill="#F29C9A"/><text x="20" y="10.5" class="chip" fill="#F29C9A">INSTITUTIONS</text></g><g transform="translate(479 228)"><path d="M10 0C10.6 6.5 13.5 9.4 20 10 13.5 10.6 10.6 13.5 10 20 9.4 13.5 6.5 10.6 0 10 6.5 9.4 9.4 6.5 10 0z" transform="scale(.6)" fill="#8FD4B0"/><text x="20" y="10.5" class="chip" fill="#8FD4B0">COMMITMENT</text></g>
+</g>
+</svg>
