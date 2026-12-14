@@ -8,7 +8,7 @@ I'm Hana, a Research Associate at Harvard Business School. I study innovation as
 
 #### 🧩 Other projects
 
-I also study when control of a critical input, such as high-bandwidth memory, becomes leadership in a technology ([code](https://github.com/hana-kwon/critical-input-concentration)); whether U.S.-trained scientists bring new techniques home to China; how entrepreneurs' commitments hold up after temporary setbacks, in an experiment with about 2,200 participants; and how a seller's national identity plays on a partisan marketplace. Before HBS, I co-founded an EdTech startup that built an AI platform for preschool English immersion, analyzed industrial policy and battery and semiconductor supply chains at a Korean government think tank, and advised technology and manufacturing firms as a strategy consultant.
+I also study when control of a critical input, such as high-bandwidth memory, becomes leadership in a technology ([code](https://github.com/hana-kwon/critical-input-concentration)); whether U.S.-trained scientists bring new techniques home to China; how entrepreneurs' commitments hold up after temporary setbacks, in an experiment with about 2,200 participants; and how a seller's national identity plays on a partisan marketplace.
 
 #### 🔗 Links
 
