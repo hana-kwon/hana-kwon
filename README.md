@@ -1,4 +1,4 @@
-I'm Hana, a Research Associate at Harvard Business School, where I work with Andy Wu, Ebehi Iyoha, and Jaya Wen. I study how firms organize specialized knowledge to exploit technological opportunities, how entrepreneurs evaluate and commit to opportunities under uncertainty, and how industrial policy, trade frictions, and talent mobility shape the rate and direction of technological innovation.
+I'm Hana, a Research Associate at Harvard Business School. I study innovation as creating, diffusing, and absorbing knowledge and capturing value from it: how firms organize knowledge, how entrepreneurs commit under uncertainty, and how institutions shape its direction.
 
 #### 🧠 Knowledge
 
